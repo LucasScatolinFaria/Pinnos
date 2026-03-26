@@ -286,3 +286,4 @@ npm run preview
 - conectar o WhatsApp oficial da empresa
 - criar pagina de produto mais completa
 - adicionar backend ou painel administrativo no futuro
+# Pinnos
