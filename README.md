@@ -287,3 +287,4 @@ npm run preview
 - criar pagina de produto mais completa
 - adicionar backend ou painel administrativo no futuro
 # Pinnos
+# Pinnos
